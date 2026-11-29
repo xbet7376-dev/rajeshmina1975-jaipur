@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://xbet7376-dev.github.io/rajeshmina1975-jaipur/sitemap.xml
+
